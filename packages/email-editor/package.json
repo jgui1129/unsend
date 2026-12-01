@@ -33,7 +33,7 @@
     "react": "^18.3.1"
   },
   "dependencies": {
-    "@tiptap/core": "^2.4.0",
+    "@tiptap/core": "^2.27.3",
     "@tiptap/extension-code-block": "^2.4.0",
     "@tiptap/extension-color": "^2.4.0",
     "@tiptap/extension-heading": "^2.4.0",
